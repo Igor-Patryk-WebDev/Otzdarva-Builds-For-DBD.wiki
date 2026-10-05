@@ -1,6 +1,3 @@
-
-# Essential Keybinds
-
 | Action|Keybind|
 |:-------------:|:-------------:|
 |Close menu / Return|Escape|
