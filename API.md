@@ -2,4 +2,4 @@
 
  `/api/builds.php`
 
-_returns an json object with all curently existing builds_
+_returns a json object with all curently existing builds_
